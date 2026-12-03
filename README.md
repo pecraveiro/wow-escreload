@@ -35,6 +35,7 @@ Extra command:
 1. Download the latest release.
 2. Extract the `EscReload` folder into your AddOns directory:
    - Retail: `World of Warcraft\_retail_\Interface\AddOns\`
+   - WoW Forever: `World of Warcraft\_forever_\Interface\AddOns\`
    - MoP Classic / TBC Classic: the matching `_classic_` folder for your client (for example `_classic_`, `_classic_era_`)
 3. Restart the game, or type `/reload`.
 4. Press **ESC**: the **Reload UI** button appears above **Log Out**.
@@ -44,10 +45,11 @@ Extra command:
 | Client                    | Game version | Interface |
 |---------------------------|--------------|-----------|
 | Retail                    | 12.1.5       | 120105    |
+| WoW Forever               | 1.60.1       | 16001     |
 | Mists of Pandaria Classic | 5.5.4        | 50504     |
 | TBC Classic (Anniversary) | 2.5.6        | 20506     |
 
-Other clients (Classic Era, Forever) have not been tested yet. Reports are welcome.
+Classic Era has not been tested yet. Reports are welcome.
 
 You can check your client's interface number in game with:
 
@@ -103,6 +105,7 @@ Comando extra:
 1. Baixe a última versão.
 2. Extraia a pasta `EscReload` no diretório de AddOns:
    - Retail: `World of Warcraft\_retail_\Interface\AddOns\`
+   - WoW Forever: `World of Warcraft\_forever_\Interface\AddOns\`
    - MoP Classic / TBC Classic: a pasta `_classic_` correspondente ao seu cliente (por exemplo `_classic_`, `_classic_era_`)
 3. Reinicie o jogo ou digite `/reload`.
 4. Pressione **ESC**: o botão **Recarregar UI** aparece acima de **Desconectar**.
@@ -112,10 +115,11 @@ Comando extra:
 | Cliente                   | Versão do jogo | Interface |
 |---------------------------|----------------|-----------|
 | Retail                    | 12.1.5         | 120105    |
+| WoW Forever               | 1.60.1         | 16001     |
 | Mists of Pandaria Classic | 5.5.4          | 50504     |
 | TBC Classic (Aniversário) | 2.5.6          | 20506     |
 
-Outros clientes (Classic Era, Forever) ainda não foram testados. Relatos são bem-vindos.
+O Classic Era ainda não foi testado. Relatos são bem-vindos.
 
 Para ver o número de interface do seu cliente, digite no jogo:
 
